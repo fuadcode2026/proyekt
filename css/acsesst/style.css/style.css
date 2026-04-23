@@ -1,0 +1,106 @@
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: #f3efe5; 
+    background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png');
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+
+.vintage-container {
+    text-align: center;
+    position: relative;
+    padding: 20px;
+    margin-bottom: 50px; 
+}
+
+
+.the-text {
+    font-family: 'Cinzel', serif;
+    font-size: 26px;
+    color: #b38b4d; 
+    letter-spacing: 0.3em;
+    margin: 0;
+    position: relative;
+    top: 25px; 
+    z-index: 2;
+}
+
+
+.hamilton-text {
+    font-family: 'Pinyon Script', cursive;
+    font-size: 160px;
+    font-weight: 400;
+    color: #1c1c1c; 
+    margin: 0;
+    line-height: 0.9;
+    z-index: 1;
+}
+
+
+.font-family-text {
+    font-family: 'Cinzel', serif;
+    font-size: 38px;
+    color: #b38b4d;
+    letter-spacing: 0.4em;
+    margin-top: -15px; 
+    font-weight: 700;
+}
+
+/* "SCRIPT, SERIF, & EXTRAS" Yazısı */
+.subtitle-text {
+    font-family: 'Cinzel', serif;
+    font-size: 22px;
+    color: #1c1c1c;
+    letter-spacing: 0.35em;
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+
+.crafted-text {
+    font-family: 'Pinyon Script', cursive;
+    font-size: 35px;
+    color: #b38b4d;
+    margin-top: 20px;
+}
+
+
+.bottom-banner {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #8c7355;
+    background-image: url('https://www.transparenttextures.com/patterns/old-wall.png');
+    color: #f3efe5;
+    text-align: center;
+    padding: 18px 0;
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+    letter-spacing: 0.3em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.15);
+}
+
+.divider {
+    opacity: 0.4;
+    font-weight: normal;
+}
+
+
+@media (max-width: 800px) {
+    .hamilton-text { font-size: 100px; }
+    .font-family-text { font-size: 24px; }
+    .subtitle-text { font-size: 16px; }
+    .crafted-text { font-size: 24px; }
+    .bottom-banner { font-size: 10px; flex-wrap: wrap; }
+}
